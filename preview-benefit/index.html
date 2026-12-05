@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benefit Assessment · Shrimp Aquaculture Workbench</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+:root{--navy:#123246;--blue:#1d6f8c;--ink:#1f2933;--muted:#64748b;--line:#dbe3ea;--bg:#f7f9fb;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.6}
+header{background:var(--navy);color:#fff;padding:16px 24px}
+header .bar{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header h1{font-size:17px;font-weight:600;margin:0}
+header span{font-size:12px;color:#cfe3ed}
+.wrap{max-width:1180px;margin:auto;padding:28px 24px 60px}
+h2{font-size:15px;font-weight:600;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+.intro{font-size:13px;color:var(--muted);margin:0}
+.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+select,button{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink)}
+button.primary{background:var(--blue);color:#fff;border-color:var(--blue);cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer;background:#fff;color:var(--muted)}
+.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tab{padding:6px 12px;border:1px solid var(--line);border-radius:7px;font-size:12px;cursor:pointer;background:#fff}
+.tab.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.chartbox{position:relative;width:100%;height:420px}
+.params{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 18px}
+.p{display:flex;align-items:center;gap:8px;font-size:12px}
+.p label{flex:0 0 130px;color:var(--muted)}
+.p input[type=range]{flex:1}
+.p output{width:58px;text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:12px;margin-top:8px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600;background:#fafbfc}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+</style>
+</head>
+<body>
+<header><div class="bar"><h1>Benefit assessment · Multi-mode analysis</h1><span>Shrimp aquaculture workbench · English showcase</span></div></header>
+<div class="wrap">
+  <div class="card">
+    <h2>Overview</h2>
+    <p class="intro">Compare culture modes across economic return, emission intensity, social benefit and an integrated score. Growth-rate scenarios (Max / Mean / Min) and model parameters can be changed interactively.</p>
+  </div>
+
+  <div class="card">
+    <h2>Control panel</h2>
+    <div class="ctrl">
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="ctrl">
+      <select id="scen" onchange="draw()">
+        <option value="rHigh">Scenario: Max growth</option>
+        <option value="rMid" selected>Scenario: Mean growth</option>
+        <option value="rLow">Scenario: Min growth</option>
+      </select>
+      <div class="tabs" id="tabs">
+        <div class="tab on" data-ind="profit">Economic · Profit</div>
+        <div class="tab" data-ind="emission">Ecological · Emission</div>
+        <div class="tab" data-ind="social">Social benefit</div>
+        <div class="tab" data-ind="score">Integrated score</div>
+      </div>
+    </div>
+    <div class="chartbox"><canvas id="chart" role="img" aria-label="Benefit indicators by culture mode over culture days">Benefit indicator chart</canvas></div>
+    <div class="note">Profit: USD/m² · Emission: g/kg · Social benefit: USD/m² · Integrated score: normalized profit + social − emission (days 50–150).</div>
+  </div>
+
+  <div class="card">
+    <h2>Parameter editor</h2>
+    <div class="ctrl">
+      <select id="selModel" onchange="syncParams()"></select>
+      <button class="primary" onclick="applyParams()">Apply changes</button>
+      <button onclick="resetParams()">Reset defaults</button>
+    </div>
+    <div class="params" id="params"></div>
+    <div class="note">Changes affect the selected model only and redraw all charts immediately.</div>
+  </div>
+
+  <div class="card">
+    <h2>Summary at harvest</h2>
+    <table><thead><tr><th>Model</th><th>Profit (USD/m²)</th><th>Emission (g/kg)</th><th>Social (USD/m²)</th><th>Best day</th></tr></thead><tbody id="sum"></tbody></table>
+  </div>
+</div>
+
+<script>
+const T_MAX=150, T=[]; for(let x=0;x<=150;x++) T.push(x);
+const I50=50;
+const DEF=[
+ {id:'case_pmc',name:'Case PMC',type:'Case',color:'#0c8a8a',n0:230,z:-0.00616,cost:0.048,rLow:0.984447,rMid:0.9777696,rHigh:0.96966,base:18,poll:0.199416667,co2:5.65,build:50,harvest:120,carbon:-0.02,protein:0.25,price:20,subsidy:0.03,gender:0.01},
+ {id:'case_pimta',name:'Case PIMTA',type:'Case',color:'#f97316',n0:60,z:-0.001918368,cost:0.0109,rLow:0.991267,rMid:0.98465625,rHigh:0.9771,base:23,poll:0.021333333,co2:0.32,build:50,harvest:121,carbon:0.08,protein:0.25,price:20,subsidy:0.03,gender:0.01},
+ {id:'case_pmcs',name:'Case PMC_S',type:'Case',color:'#7c3aed',n0:80,z:-0.007,cost:0.01664,rLow:0.9988,rMid:0.9880533,rHigh:0.977224,base:25,poll:0.111,co2:2.97,build:50,harvest:120,carbon:-0.01,protein:0.25,price:20,subsidy:0.03,gender:0.01},
+ {id:'tot_pmc',name:'Total PMC',type:'Total',color:'#0891b2',n0:100,z:-0.00616,cost:0.015311,rLow:0.984447,rMid:0.9777696,rHigh:0.96966,base:21,poll:0.431,co2:5.65,build:50,harvest:120,carbon:-0.01,protein:0.25,price:20,subsidy:0.03,gender:0.015},
+ {id:'tot_pimta',name:'Total PIMTA',type:'Total',color:'#ea580c',n0:100,z:-0.00163,cost:0.015311,rLow:0.991267,rMid:0.98465625,rHigh:0.9771,base:19,poll:0.418583333,co2:0.32,build:50,harvest:120,carbon:0.06,protein:0.25,price:20,subsidy:0.03,gender:0.015},
+ {id:'tot_pmcs',name:'Total PMC_S',type:'Total',color:'#a855f7',n0:80,z:-0.007,cost:0.01524,rLow:0.9988,rMid:0.9880533,rHigh:0.977224,base:25,poll:0.3525,co2:2.97,build:50,harvest:120,carbon:0,protein:0.25,price:20,subsidy:0.03,gender:0.015},
+ {id:'case_isic1',name:'Case ISIC 1',type:'Case',color:'#16a34a',n0:800,z:-0.0009723,cost:0.488262911,rLow:0.982,rMid:0.9802,rHigh:0.97865,base:21,poll:8.0393,co2:106.43,build:40.3,harvest:120,carbon:-0.03,protein:0.25,price:20,subsidy:0.14,gender:0.07},
+ {id:'case_isic2',name:'Case ISIC 2',type:'Case',color:'#84cc16',n0:700,z:-0.00058,cost:0.488262911,rLow:0.982,rMid:0.9802,rHigh:0.97865,base:19,poll:0.9518,co2:69.58,build:40.3,harvest:120,carbon:-0.03,protein:0.25,price:20,subsidy:0.14,gender:0.07},
+ {id:'case_isirc',name:'Case ISIRC',type:'Case',color:'#ca8a04',n0:600,z:0.000866564,cost:0.824232971,rLow:0.9864,rMid:0.98175,rHigh:0.9771,base:30,poll:5.7122,co2:80.64,build:40.3,harvest:120,carbon:-0.04,protein:0.25,price:20,subsidy:0.54,gender:0.27},
+ {id:'tot_isic',name:'Total ISIC',type:'Total',color:'#dc2626',n0:800,z:-0.00217,cost:0.359460552,rLow:0.985656,rMid:0.977,rHigh:0.968792,base:19.9,poll:8.0393,co2:106.43,build:40.3,harvest:120,carbon:-0.03,protein:0.25,price:20,subsidy:0.024,gender:0.012},
+ {id:'tot_isirc',name:'Total ISIRC',type:'Total',color:'#db2777',n0:500,z:-0.00225,cost:0.228273004,rLow:0.9926,rMid:0.983,rHigh:0.974,base:19.9,poll:0.9518,co2:69.58,build:40.3,harvest:120,carbon:-0.03,protein:0.25,price:20,subsidy:0.043,gender:0.0215},
+ {id:'tot_isbic',name:'Total ISBIC',type:'Total',color:'#b45309',n0:800,z:-0.00553,cost:0.121358958,rLow:0.986276,rMid:0.981,rHigh:0.97555,base:19.9,poll:5.7122,co2:80.64,build:40.3,harvest:120,carbon:-0.04,protein:0.25,price:20,subsidy:0.038,gender:0.019}
+];
+let MODELS=JSON.parse(JSON.stringify(DEF));
+let SEL=new Set(['case_pmc','case_pimta','case_isirc']);
+let IND='profit';
+const PDEF=[['n0','Stocking n0',1,0],['z','Decay z',0.000001,9],['cost','Daily cost',0.0001,6],['rMid','Growth r (mean)',0.0001,6],['base','Final weight base',0.1,2],['poll','Pollution/day',0.001,6],['co2','CO2/day',0.01,2],['build','Build CO2',0.1,2],['carbon','Carbon value',0.01,3],['protein','Protein ratio',0.05,2],['price','Protein price',1,2],['subsidy','Social income/day',0.005,4],['gender','Gender value',0.005,4]];
+function cur(){return MODELS.find(m=>m.id===document.getElementById('selModel').value);}
+function baseAt(m,r){return T.map(t=>0.1+m.base*Math.pow((1-Math.pow(r,t))/(1-Math.pow(r,T_MAX)),3));}
+function yieldAt(m,r){const b=baseAt(m,r);return T.map((t,i)=>m.n0*Math.exp(m.z*t)*b[i]/1000);}
+function priceAt(b){return b.map(x=>-40.7/x+9.2467);}
+function profitAt(m,r){const b=baseAt(m,r),y=yieldAt(m,r),p=priceAt(b);return T.map((t,i)=>y[i]*p[i]-m.cost*t);}
+function emitAt(m,r){const y=yieldAt(m,r);return T.map((t,i)=>((m.poll+m.co2)*t+m.build)/y[i]);}
+function socialAt(m,r){const y=yieldAt(m,r);return T.map((t,i)=>y[i]*m.protein*m.price+m.subsidy*t+y[i]*m.carbon+m.gender*t);}
+function scoreAt(m,r){const p=profitAt(m,r),s=socialAt(m,r),e=emitAt(m,r);const n=a=>{const sl=a.slice(I50),mn=Math.min.apply(null,sl),mx=Math.max.apply(null,sl);return a.map(v=>(v-mn)/((mx-mn)||1));};const pn=n(p),sn=n(s),en=n(e),out=new Array(T.length).fill(null);let bt=50,bs=-Infinity;for(let i=I50;i<T.length;i++){out[i]=pn[i]+sn[i]-en[i];if(out[i]>bs){bs=out[i];bt=T[i];}}return {score:out,best:bt};}
+function series(m,field){const r=m[field];if(IND==='profit')return profitAt(m,r);if(IND==='emission')return emitAt(m,r);if(IND==='social')return socialAt(m,r);const s=scoreAt(m,r);return s.score.map((v,i)=>i>=I50?v:null);}
+function draw(){
+  const field=document.getElementById('scen').value;
+  const ds=MODELS.filter(m=>SEL.has(m.id)).map(m=>({label:m.name,data:series(m,field),borderColor:m.color,backgroundColor:m.color,borderWidth:2,pointRadius:0,tension:.25,spanGaps:false}));
+  if(window.ch)window.ch.destroy();
+  window.ch=new Chart(document.getElementById('chart'),{type:'line',data:{labels:T,datasets:ds},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom',labels:{font:{size:11},usePointStyle:true}}},scales:{x:{title:{display:true,text:'Culture days'},ticks:{maxTicksLimit:12}},y:{title:{display:true,text:{profit:'Profit (USD/m²)',emission:'Emission (g/kg)',social:'Social benefit (USD/m²)',score:'Integrated score'}[IND]}}}}});
+  const rows=MODELS.filter(m=>SEL.has(m.id)).map(m=>{const r=m[field],h=m.harvest,sc=scoreAt(m,r);return '<tr><td>'+m.name+'</td><td>'+profitAt(m,r)[h].toFixed(2)+'</td><td>'+emitAt(m,r)[h].toFixed(2)+'</td><td>'+socialAt(m,r)[h].toFixed(2)+'</td><td>'+sc.best.toFixed(0)+'</td></tr>';});
+  document.getElementById('sum').innerHTML=rows.join('');
+}
+function buildChips(){document.getElementById('chips').innerHTML=MODELS.map(m=>'<span class="chip'+(SEL.has(m.id)?' on':'')+'" data-id="'+m.id+'" onclick="toggle(this)">'+m.name+'</span>').join('');}
+function toggle(el){const id=el.dataset.id;if(SEL.has(id))SEL.delete(id);else SEL.add(id);el.classList.toggle('on');draw();}
+function syncParams(){const m=cur();document.getElementById('params').innerHTML=PDEF.map(p=>'<div class="p"><label>'+p[1]+'</label><input type="range" id="p_'+p[0]+'" min="'+(m[p[0]]*0.5)+'" max="'+(m[p[0]]*1.5)+'" step="'+p[2]+'" value="'+m[p[0]]+'" oninput="document.getElementById(\'o_'+p[0]+'\').textContent=(+this.value).toFixed('+p[3]+')"><output id="o_'+p[0]+'">'+(+m[p[0]]).toFixed(p[3])+'</output></div>').join('');}
+function applyParams(){const m=cur();PDEF.forEach(p=>{m[p[0]]=+document.getElementById('p_'+p[0]).value;});draw();}
+function resetParams(){MODELS=JSON.parse(JSON.stringify(DEF));buildChips();syncParams();draw();}
+document.getElementById('selModel').innerHTML=MODELS.map(m=>'<option value="'+m.id+'">'+m.name+'</option>').join('');
+document.querySelectorAll('#tabs .tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('#tabs .tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');IND=t.dataset.ind;draw();});
+buildChips();syncParams();draw();
+</script>
+</body>
+</html>

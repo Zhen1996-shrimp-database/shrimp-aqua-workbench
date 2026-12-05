@@ -5,47 +5,127 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shrimp Aquaculture Workbench · Public Preview</title>
 <style>
-:root{--bg:#f7f9fb;--card:#ffffff;--ink:#1f2933;--muted:#64748b;--line:#dbe3ea;--accent:#1d6f8c;--accent2:#e8f2f6}
+:root{--navy:#123246;--blue:#1d6f8c;--ink:#1f2933;--muted:#64748b;--line:#dbe3ea;--bg:#f7f9fb;--card:#ffffff;--warn:#fff8e6;--warnline:#f2dfa8;--warnink:#7a5b12}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.6}
-.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 64px}
-.top{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:28px}
-.tag{display:inline-block;background:var(--accent2);color:var(--accent);font-size:12px;padding:3px 10px;border-radius:999px;letter-spacing:.04em}
-h1{font-size:28px;font-weight:600;margin:14px 0 8px}
-.lead{font-size:15px;color:var(--muted);max-width:720px}
-.note{background:#fff8e6;border:1px solid #f2dfa8;border-radius:10px;padding:14px 16px;font-size:13px;color:#7a5b12;margin:20px 0 30px}
+header{background:var(--navy);color:#fff;padding:14px 24px}
+.bar{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-size:15px;font-weight:600}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:#dcecf3;text-decoration:none;font-size:12px}
+nav a:hover{color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:26px;font-weight:600;margin:0 0 8px}
+.chip{display:inline-block;background:#e8f2f6;color:var(--blue);font-size:12px;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.notice{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:14px 16px;font-size:13px;color:var(--warnink);margin:20px 0 26px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:28px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .l{font-size:12px;color:var(--muted)}
+.kpi .v{font-size:22px;font-weight:600;margin-top:4px}
+.kpi .s{font-size:11px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;scroll-margin-top:20px}
 .card h2{font-size:15px;font-weight:600;margin:0 0 6px}
-.card p{font-size:13px;color:var(--muted);margin:0}
+.card p{font-size:13px;color:var(--muted);margin:0 0 12px}
+button{font:inherit;font-size:12px;padding:7px 12px;border:1px solid var(--blue);border-radius:7px;background:var(--blue);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--muted);border-color:var(--line)}
 .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.mask{display:none;position:absolute;inset:0;background:rgba(10,30,45,.45);z-index:10}
+.mask.on{display:block}
+.modal{position:absolute;left:50%;top:14%;transform:translateX(-50%);width:min(560px,92%);background:#fff;border-radius:14px;padding:22px 24px;z-index:11;box-shadow:0 12px 40px rgba(10,30,45,.22)}
+.modal h2{font-size:17px;font-weight:600;margin:0 0 4px}
+.modal .hint{font-size:12px;color:var(--warnink);background:var(--warn);border-radius:8px;padding:8px 10px;margin:10px 0 18px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;margin:10px 0}
+.row label{flex:0 0 190px;color:var(--muted)}
+.row input[type=range]{flex:1}
+.row output{width:64px;text-align:right;font-variant-numeric:tabular-nums}
+.result{margin-top:18px;background:#eef5f8;border-radius:9px;padding:14px;font-size:13px}
+.result b{font-size:20px;font-weight:600;color:var(--blue)}
+.actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
 </style>
 </head>
 <body>
+<header>
+  <div class="bar">
+    <div class="logo">Shrimp Aquaculture Workbench · English preview</div>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#search">Literature Search</a>
+      <a href="#etl">ETL Pipeline</a>
+      <a href="#review">Data Review</a>
+      <a href="#quality">Data Quality</a>
+      <a href="#dedup">Deduplication</a>
+      <a href="#newlit">New Literature</a>
+      <a href="#benefit">Benefit Assessment</a>
+      <a href="#database">Main Database</a>
+      <a href="#schema">Schema</a>
+      <a href="#summary">Database Summary</a>
+    </nav>
+  </div>
+</header>
+
 <div class="wrap">
-  <div class="top">
-    <span class="tag">Public preview · English edition</span>
-    <h1>Shrimp Aquaculture Industry Database Workbench</h1>
-    <p class="lead">A structured research workbench for organizing shrimp aquaculture literature and evidence across water quality, growth, nutrient discharge, economics, cost and environmental performance.</p>
+  <span class="chip">Public preview · English edition</span>
+  <h1>Shrimp Aquaculture Industry Database · Workbench</h1>
+  <p style="color:var(--muted);font-size:14px;margin:0">Module structure and navigation are shown for preview. Analytical content is withheld.</p>
+
+  <div class="notice">This page mirrors the original platform structure only. No datasets, coordinates, tables, charts, source files or generation materials are included. The Benefit Assessment module below opens an illustrative parameter demo that uses no database values.</div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="l">Modules</div><div class="v">11</div><div class="s">Structure only</div></div>
+    <div class="kpi"><div class="l">Data sheets</div><div class="v">—</div><div class="s">Full version</div></div>
+    <div class="kpi"><div class="l">Records</div><div class="v">—</div><div class="s">Full version</div></div>
+    <div class="kpi"><div class="l">Sites</div><div class="v">—</div><div class="s">Full version</div></div>
   </div>
 
-  <div class="note">This public preview shows only the platform structure and module overview. Full data, analytical charts, tables and downloadable files are not included here and are available to authorized users on request.</div>
-
   <div class="grid">
-    <div class="card"><h2>Overview</h2><p>Dashboard view of the workbench and its main sections.</p></div>
-    <div class="card"><h2>Literature search</h2><p>Search and discovery entry points for academic sources.</p></div>
-    <div class="card"><h2>ETL pipeline</h2><p>Monitoring view for data ingestion and processing stages.</p></div>
-    <div class="card"><h2>Data review</h2><p>Manual review workflow for evidence and extracted values.</p></div>
-    <div class="card"><h2>Data quality</h2><p>Rule-based quality checks and issue tracking.</p></div>
-    <div class="card"><h2>Deduplication</h2><p>Review of potential duplicate records and merging decisions.</p></div>
-    <div class="card"><h2>New literature</h2><p>Quarantine area for newly discovered records before approval.</p></div>
-    <div class="card"><h2>Benefit assessment</h2><p>Economic, ecological and social evaluation modules.</p></div>
-    <div class="card"><h2>Main database</h2><p>Browsing interface for the curated database.</p></div>
-    <div class="card"><h2>Schema</h2><p>Field dictionary and table structure documentation.</p></div>
-    <div class="card"><h2>Database summary</h2><p>High-level summary views of the curated evidence base.</p></div>
+    <div class="card" id="overview"><h2>Overview</h2><p>Dashboard view of the workbench and its main sections.</p></div>
+    <div class="card" id="search"><h2>Literature Search</h2><p>Search and discovery entry points for academic sources.</p></div>
+    <div class="card" id="etl"><h2>ETL Pipeline</h2><p>Monitoring view for data ingestion and processing stages.</p></div>
+    <div class="card" id="review"><h2>Data Review</h2><p>Manual review workflow for evidence and extracted values.</p></div>
+    <div class="card" id="quality"><h2>Data Quality</h2><p>Rule-based quality checks and issue tracking.</p></div>
+    <div class="card" id="dedup"><h2>Deduplication</h2><p>Review of potential duplicate records and merging decisions.</p></div>
+    <div class="card" id="newlit"><h2>New Literature</h2><p>Quarantine area for newly discovered records before approval.</p></div>
+    <div class="card" id="benefit">
+      <h2>Benefit Assessment</h2>
+      <p>Economic, ecological and social evaluation modules with an interactive parameter preview.</p>
+      <button onclick="openDemo()">Open prediction preview</button>
+    </div>
+    <div class="card" id="database"><h2>Main Database</h2><p>Browsing interface for the curated database.</p></div>
+    <div class="card" id="schema"><h2>Schema</h2><p>Field dictionary and table structure documentation.</p></div>
+    <div class="card" id="summary"><h2>Database Summary</h2><p>High-level summary views of the curated evidence base.</p></div>
   </div>
 
   <div class="foot">Public preview only. No datasets, coordinates, source files or generation materials are exposed on this page.</div>
 </div>
+
+<div class="mask" id="mask" onclick="closeDemo(event)">
+  <div class="modal" id="modal" onclick="event.stopPropagation()">
+    <h2>Benefit assessment · Parameter preview</h2>
+    <div class="hint">Illustrative only. No values from the research database are used or displayed.</div>
+    <div class="row"><label>Stocking density</label><input id="d" type="range" min="10" max="100" value="40" oninput="calc()"><output id="do">40</output></div>
+    <div class="row"><label>Survival rate</label><input id="s" type="range" min="40" max="95" value="75" oninput="calc()"><output id="so">75</output></div>
+    <div class="row"><label>Feed conversion ratio</label><input id="f" type="range" min="10" max="25" value="14" oninput="calc()"><output id="fo">1.4</output></div>
+    <div class="row"><label>Price index</label><input id="p" type="range" min="8" max="15" value="10" oninput="calc()"><output id="po">1.0</output></div>
+    <div class="result">Illustrative benefit index: <b id="out">—</b></div>
+    <div class="actions"><button class="ghost" onclick="closeDemo()">Close</button></div>
+  </div>
+</div>
+
+<script>
+function calc(){
+  var d=+document.getElementById('d').value;
+  var s=+document.getElementById('s').value;
+  var f=+document.getElementById('f').value/10;
+  var p=+document.getElementById('p').value/10;
+  document.getElementById('do').textContent=d;
+  document.getElementById('so').textContent=s;
+  document.getElementById('fo').textContent=f.toFixed(1);
+  document.getElementById('po').textContent=p.toFixed(1);
+  document.getElementById('out').textContent=Math.round(d*s/100*(1/f)*p*10)/10;
+}
+function openDemo(){calc();document.getElementById('mask').classList.add('on');}
+function closeDemo(){document.getElementById('mask').classList.remove('on');}
+</script>
 </body>
 </html>

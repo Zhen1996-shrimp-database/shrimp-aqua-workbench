@@ -1,0 +1,111 @@
+{
+  "updated_at": "2026-12-19T17:43:47+08:00",
+  "rows": [
+    {
+      "id": "DR-20261219-01",
+      "found_at": "2026-12-19T17:43:47+08:00",
+      "sheet": "产污与污染当量",
+      "title": "Effects of dietary calcium sources on growth, feed utilization, lipid metabolism, and physiological responses in juvenile Pacific white shrimp (Litopenaeus vannamei)",
+      "authors": "Yurui Zhou; Yu He; Tiantian Xu; Xiaoru Chen; Yinzhao Zhang; Feng Tang; Lu Zhang; Tingting Zhu",
+      "journal": "Aquaculture Reports",
+      "year": 2026,
+      "doi": "10.1016/j.aqrep.2026.103996",
+      "link": "https://doi.org/10.1016/j.aqrep.2026.103996",
+      "abstract": "The experiment evaluated effects of four dietary calcium sources—calcium formate (CF), calcium lactate (CL), calcium carbonate (CC), and calcium dihydrogen phosphate (CDP) on growth, lipid metabolism, hepatopancreatic status, and immune-antioxidant responses of juvenile Pacific white shrimp ( Litopenaeus vannamei ). Four diets containing approximately 42% crude protein, 8% crude lipid, 2.0% phosphorus, and 2.3% calcium were fed to 360 shrimp (1.01 ± 0.02 g) for 8 weeks, with three replicates of 30 shrimp per treatment. Final weight (FW) and percentage weight gain (PWG) were higher in CF, CC, and CDP than in CL, whereas feed efficiency (FE) was highest in CDP; specific growth rate (SGR) showed no significant variation across treatments. Dietary calcium source also altered tissue composition",
+      "values": {
+        "数据来源": "10.1016/j.aqrep.2026.103996",
+        "年份": "2026",
+        "备注（参考文献题目）": "Effects of dietary calcium sources on growth, feed utilization, lipid metabolism, and physiological responses in juvenile Pacific white shrimp (Litopenaeus vannamei) | DOI:10.1016/j.aqrep.2026.103996",
+        "文献来源（作者+et al）": "Yurui Zhou; Yu He; Tiantian Xu; Xiaoru Chen; Yinzhao Zhang; Feng Tang; Lu Zhang; Tingting Zhu"
+      },
+      "source": "10.1016/j.aqrep.2026.103996",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261219-02",
+      "found_at": "2026-12-19T17:43:47+08:00",
+      "sheet": "生长参数",
+      "title": "DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN AUTOMATIC SHRIMP FEEDER WITH AN ADJUSTABLE SPREADING RADIUS",
+      "authors": "Nguyen Nhat Duy; Vu Tuan Kiet",
+      "journal": "Journal of Thu Dau Mot University",
+      "year": 2026,
+      "doi": "10.37550/tdmu.ejs/2026.04.766",
+      "link": "https://doi.org/10.37550/tdmu.ejs/2026.04.766",
+      "abstract": "The paper presents the results of research on the design, fabrication, and experimental evaluation of a prototype automatic shrimp feeder for intensive industrial shrimp farming. The device uses a centrifugal impeller driven by a variable-speed DC motor, allowing flexible control of the feed spreading radius. The experimental process was carried out at six impeller speeds (from 800 to 1800 rpm) to evaluate key operational criteria: average spreading radius, feed retention rate on machine walls, pellet breakage rate, spatial distribution uniformity (coefficient of variation, CV), and spreading yield. The experimental results determined that the machine operates effectively in the range of 1200–1400 rpm, achieving a spreading radius of 5.0 to 6.2 m with mean feed retention and pellet breakag",
+      "values": {
+        "数据来源": "10.37550/tdmu.ejs/2026.04.766",
+        "年份": "2026",
+        "备注（参考文献题目）": "DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN AUTOMATIC SHRIMP FEEDER WITH AN ADJUSTABLE SPREADING RADIUS | DOI:10.37550/tdmu.ejs/2026.04.766",
+        "文献来源（作者+et al）": "Nguyen Nhat Duy; Vu Tuan Kiet"
+      },
+      "source": "10.37550/tdmu.ejs/2026.04.766",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261219-03",
+      "found_at": "2026-12-19T17:43:47+08:00",
+      "sheet": "生长参数",
+      "title": "Effects of dietary Tetrastigma hemsleyanum extract on the growth performance, physiological health, transcriptomic and metabolomic responses, and intestinal microflora of Litopenaeus vannamei",
+      "authors": "Ze Wang; Yan Song; Jiaxing Wang; Shanshan Shui; Mingzhu Ma; Yiyuan Luo; Anle Xu; Jipeng Sun",
+      "journal": "Aquaculture Reports",
+      "year": 2026,
+      "doi": "10.1016/j.aqrep.2026.103956",
+      "link": "https://doi.org/10.1016/j.aqrep.2026.103956",
+      "abstract": "To address antibiotic overuse in aquaculture, this study evaluated Tetrastigma hemsleyanum extract (THE) as a natural feed additive for Litopenaeus vannamei. Shrimp (initial body weight: 0.58 ± 0.01 g) were randomly assigned to five groups and fed diets supplemented with 0, 1, 2, 4, or 8 g/kg THE for 56 days (denoted A0, A1, A2, A3, and A4, respectively). The A2 group (2 g/kg) exhibited the best growth performance, with weight gain (WG) and specific growth rate (SGR) significantly increased by 56.28% and 15.14%, respectively, compared to the control group. Moreover, the survival rate of shrimp in the A2 group following Vibrio parahaemolyticus challenge was significantly higher than that of the control group, indicating enhanced disease resistance.THE significantly improved digestive‑absorp",
+      "values": {
+        "特定增长率 (%/day)": "56.28",
+        "数据来源": "10.1016/j.aqrep.2026.103956",
+        "年份": "2026",
+        "备注（参考文献题目）": "Effects of dietary Tetrastigma hemsleyanum extract on the growth performance, physiological health, transcriptomic and metabolomic responses, and intestinal microflora of Litopenaeus vannamei | DOI:10.1016/j.aqrep.2026.103956",
+        "文献来源（作者+et al）": "Ze Wang; Yan Song; Jiaxing Wang; Shanshan Shui; Mingzhu Ma; Yiyuan Luo; Anle Xu; Jipeng Sun"
+      },
+      "source": "10.1016/j.aqrep.2026.103956",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261219-04",
+      "found_at": "2026-12-19T17:43:47+08:00",
+      "sheet": "生长参数",
+      "title": "Multi-faceted insights into euryhaline adaptation of Litopenaeus vannamei from growth and osmoregulatory transcriptional regulation",
+      "authors": "Dan Zhang; Xueyu Liang; Yanan Liu; Xuying Jia; Yan Sun; Qun Liu; Wenli Zhou",
+      "journal": "Aquaculture Reports",
+      "year": 2026,
+      "doi": "10.1016/j.aqrep.2026.103960",
+      "link": "https://doi.org/10.1016/j.aqrep.2026.103960",
+      "abstract": "As one of the world's highest-yielding cultured crustacean, Litopenaeus vannamei exhibits euryhaline adaptability and has been extensively cultured in seawater, brackish water and even freshwater systems under global seawater-resource constraints. Salinity is a core environmental factor governing its growth performance, energy allocation and osmoregulation. A 30-day experiment was conducted to examine the effects of different salinities on growth, energy homeostasis and osmolyte profiles of juvenile L. vannamei . Meanwhile, a preliminary regulatory network model for euryhaline adaptation was constructed. Shrimps were cultivated in three salinities (30, 15, and <0.5), named as SC, BC and FC group respectively. At the end of the trial, the survival rate and molting frequency were similar amo",
+      "values": {
+        "数据来源": "10.1016/j.aqrep.2026.103960",
+        "年份": "2026",
+        "备注（参考文献题目）": "Multi-faceted insights into euryhaline adaptation of Litopenaeus vannamei from growth and osmoregulatory transcriptional regulation | DOI:10.1016/j.aqrep.2026.103960",
+        "文献来源（作者+et al）": "Dan Zhang; Xueyu Liang; Yanan Liu; Xuying Jia; Yan Sun; Qun Liu; Wenli Zhou"
+      },
+      "source": "10.1016/j.aqrep.2026.103960",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261219-05",
+      "found_at": "2026-12-19T17:43:47+08:00",
+      "sheet": "产污与污染当量",
+      "title": "Preliminary Assessment of Shrimp-Shell Chitosan for TSS Removal from Laundry Wastewater: Implications of Acetic Acid for COD Measurement",
+      "authors": "Maurin Diana Natalia Sinamo; Indah Yusliga Sari Purba; Irhamni Irhamni",
+      "journal": "Green and Sustainable Environments",
+      "year": 2026,
+      "doi": "10.62755/gsenv.2027.01",
+      "link": "https://doi.org/10.62755/gsenv.2027.01",
+      "abstract": "Chitosan made from shrimp-processing waste is usually tested as a coagulant with its conversion reduced to one degree of deacetylation, and when it is dosed in acetic acid the carrier adds to the chemical oxygen demand (COD) being measured. In this preliminary single-sample assessment, we prepared chitosan from Pacific white shrimp (Litopenaeus vannamei) shell at 9.5 % of the dried shell mass and tested it on one laundry wastewater, with one jar per dose, followed by one exploratory run through a sand, activated carbon and zeolite column. Against chitin prepared separately from the same shrimp species, the chitosan showed an NH2 bending band at 1586 cm−1 absent from the chitin, lacked the sharp (020) reflection of α-chitin, and showed no resolved calcite reflection. Fourier transform infra",
+      "values": {
+        "数据来源": "10.62755/gsenv.2027.01",
+        "年份": "2026",
+        "备注（参考文献题目）": "Preliminary Assessment of Shrimp-Shell Chitosan for TSS Removal from Laundry Wastewater: Implications of Acetic Acid for COD Measurement | DOI:10.62755/gsenv.2027.01",
+        "文献来源（作者+et al）": "Maurin Diana Natalia Sinamo; Indah Yusliga Sari Purba; Irhamni Irhamni"
+      },
+      "source": "10.62755/gsenv.2027.01",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    }
+  ]
+}

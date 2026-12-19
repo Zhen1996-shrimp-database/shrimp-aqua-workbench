@@ -18,24 +18,29 @@
 
 ## 安装到 WorkBuddy Agent
 
+本 skill 发布在公开仓库 `shrimp-aqua-workbench` 的 `skills/shrimp-data-retrieval/` 目录：
+https://github.com/Zhen1996-shrimp-database/shrimp-aqua-workbench/tree/main/skills/shrimp-data-retrieval
+
 ### 方式一：直接安装（推荐）
 
 在 WorkBuddy 对话里说：
 
 ```
-安装 skill：从 https://github.com/Zhen1996-shrimp-database/shrimp-data-retrieval 安装 shrimp-data-retrieval
+安装 skill：从 https://github.com/Zhen1996-shrimp-database/shrimp-aqua-workbench 的 skills/shrimp-data-retrieval 安装
 ```
 
 ### 方式二：手动克隆
 
 ```bash
 # 用户级（所有项目可用，推荐）
-git clone https://github.com/Zhen1996-shrimp-database/shrimp-data-retrieval.git \
-  ~/.workbuddy/skills/shrimp-data-retrieval
+git clone --depth 1 https://github.com/Zhen1996-shrimp-database/shrimp-aqua-workbench.git /tmp/wb
+cp -R /tmp/wb/skills/shrimp-data-retrieval ~/.workbuddy/skills/
+```
 
-# 或项目级（仅当前项目）
-git clone https://github.com/Zhen1996-shrimp-database/shrimp-aqua-workbench.git /tmp/wb
-cp -R /tmp/wb/.workbuddy/skills/shrimp-data-retrieval ./your-project/.workbuddy/skills/
+### 方式三：用 GitHub API 下载（git 协议不通时）
+
+```bash
+# 见仓库 skills/shrimp-data-retrieval/README.md，或用 WorkBuddy 的"下载 skill"功能
 ```
 
 安装后重启 WorkBuddy，skill 即可通过描述自动触发（说"检索对虾养殖数据""补充某国数据""把表格更新到平台"等）。

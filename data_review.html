@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数据库候选数据 · 待确认 · 对虾养殖产业数据库工作台</title>
+<style>
+:root{--c:#0c8a8a;--bg:#f6f8fa;--bd:#e5e7eb}*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC",sans-serif;background:var(--bg);color:#1f2937}
+header{background:linear-gradient(135deg,#0c8a8a,#16a3a3);color:#fff;padding:16px 24px}
+h1{margin:0 0 4px;font-size:20px}header p{margin:0;opacity:.9;font-size:13px}
+main{max-width:1100px;margin:20px auto;padding:0 16px}
+.bar{position:sticky;top:0;background:#fff;border:1px solid var(--bd);border-radius:8px;padding:12px 16px;margin-bottom:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:9}
+button{border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font-size:14px}
+.primary{background:var(--c);color:#fff}.ghost{background:#eef2f7;color:#333}
+h2{font-size:16px;margin:24px 0 8px}.cnt{font-size:12px;color:#6b7280;font-weight:400}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--bd);border-radius:8px;overflow:hidden}
+th,td{border-bottom:1px solid var(--bd);padding:10px 12px;text-align:left;vertical-align:top;font-size:13px}
+th{background:#f0f7f7}.meta{font-size:11px;color:#8a8f98;margin-top:3px;word-break:break-all}
+.one{background:#e8f4f4;color:#0c8a8a;padding:5px 9px;font-size:12px}
+.tip{background:#fff7e6;border:1px solid #ffd591;color:#8a5a00;padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:16px}
+</style></head><body>
+<header><h1>数据库候选数据 · 待确认</h1><p>生成时间：2026-12-19 17:43 · 每周三自动检索 · 勾选确认后自动下载确认文件</p></header>
+<main>
+<div class="tip">⚠️ 以下字段由文献摘要自动抽取，<b>务必打开原文核对数值</b>后再确认。确认后浏览器会下载一个 confirm JSON，本地脚本检测到会自动并入线上数据库并标注添加时间。</div>
+<div class="bar">
+  <button class="primary" id="dlSel">✅ 下载所选确认文件</button>
+  <button class="ghost" id="selAll">全选</button>
+  <button class="ghost" id="clrAll">清空</button>
+  <span id="hint" style="color:#6b7280;font-size:13px"></span>
+</div>
+<h2>📋 产污与污染当量 <span class="cnt">2 条</span></h2>
+<table><thead><tr><th></th><th>文献 / 来源</th><th>抽取到的字段</th><th>操作</th></tr></thead><tbody>
+<tr data-id="DR-20261219-01"><td><input type="checkbox" class="pick" value="DR-20261219-01"></td><td><a href="https://doi.org/10.1016/j.aqrep.2026.103996" target="_blank">Effects of dietary calcium sources on growth, feed utilization, lipid metabolism</a><div class="meta">10.1016/j.aqrep.2026.103996 · 2026 · 待核对（摘要自动抽取）</div></td><td>（摘要未抽出可直接入库的数值，建议打开原文后手动补）</td><td><button class="one" data-id="DR-20261219-01">✓ 单条确认</button></td></tr>
+<tr data-id="DR-20261219-05"><td><input type="checkbox" class="pick" value="DR-20261219-05"></td><td><a href="https://doi.org/10.62755/gsenv.2027.01" target="_blank">Preliminary Assessment of Shrimp-Shell Chitosan for TSS Removal from Laundry Was</a><div class="meta">10.62755/gsenv.2027.01 · 2026 · 待核对（摘要自动抽取）</div></td><td>（摘要未抽出可直接入库的数值，建议打开原文后手动补）</td><td><button class="one" data-id="DR-20261219-05">✓ 单条确认</button></td></tr>
+</tbody></table>
+<h2>📋 生长参数 <span class="cnt">3 条</span></h2>
+<table><thead><tr><th></th><th>文献 / 来源</th><th>抽取到的字段</th><th>操作</th></tr></thead><tbody>
+<tr data-id="DR-20261219-02"><td><input type="checkbox" class="pick" value="DR-20261219-02"></td><td><a href="https://doi.org/10.37550/tdmu.ejs/2026.04.766" target="_blank">DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN AUTOMATIC SHRIMP FEEDER W</a><div class="meta">10.37550/tdmu.ejs/2026.04.766 · 2026 · 待核对（摘要自动抽取）</div></td><td>（摘要未抽出可直接入库的数值，建议打开原文后手动补）</td><td><button class="one" data-id="DR-20261219-02">✓ 单条确认</button></td></tr>
+<tr data-id="DR-20261219-03"><td><input type="checkbox" class="pick" value="DR-20261219-03"></td><td><a href="https://doi.org/10.1016/j.aqrep.2026.103956" target="_blank">Effects of dietary Tetrastigma hemsleyanum extract on the growth performance, ph</a><div class="meta">10.1016/j.aqrep.2026.103956 · 2026 · 待核对（摘要自动抽取）</div></td><td>特定增长率 (%/day)=56.28</td><td><button class="one" data-id="DR-20261219-03">✓ 单条确认</button></td></tr>
+<tr data-id="DR-20261219-04"><td><input type="checkbox" class="pick" value="DR-20261219-04"></td><td><a href="https://doi.org/10.1016/j.aqrep.2026.103960" target="_blank">Multi-faceted insights into euryhaline adaptation of Litopenaeus vannamei from g</a><div class="meta">10.1016/j.aqrep.2026.103960 · 2026 · 待核对（摘要自动抽取）</div></td><td>（摘要未抽出可直接入库的数值，建议打开原文后手动补）</td><td><button class="one" data-id="DR-20261219-04">✓ 单条确认</button></td></tr>
+</tbody></table>
+</main>
+<script>
+const RUN_TS = "2026-12-19T17:43:47+08:00";
+function downloadConfirm(ids){
+  if(!ids.length){alert('请先勾选至少一条');return;}
+  const payload={ids:ids, confirmed_at:new Date().toISOString(), batch:'DB-'+Date.now(), run_ts:RUN_TS};
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='confirm-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';
+  document.body.appendChild(a);a.click();a.remove();
+  document.getElementById('hint').textContent='✅ 已下载 '+ids.length+' 条确认文件，等待本地脚本自动并入…';
+}
+document.getElementById('dlSel').onclick=function(){
+  const ids=Array.from(document.querySelectorAll('.pick:checked')).map(x=>x.value);
+  downloadConfirm(ids);
+};
+document.getElementById('selAll').onclick=function(){document.querySelectorAll('.pick').forEach(x=>x.checked=true);};
+document.getElementById('clrAll').onclick=function(){document.querySelectorAll('.pick').forEach(x=>x.checked=false);};
+document.querySelectorAll('.one').forEach(function(b){
+  b.onclick=function(){downloadConfirm([b.getAttribute('data-id')]);};
+});
+</script></body></html>

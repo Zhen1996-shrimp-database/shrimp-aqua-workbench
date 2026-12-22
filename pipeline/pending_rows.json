@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:43:47+08:00",
+  "updated_at": "2026-12-23T07:56:11+08:00",
   "rows": [
     {
       "id": "DR-20261219-01",
@@ -104,6 +104,113 @@
         "文献来源（作者+et al）": "Maurin Diana Natalia Sinamo; Indah Yusliga Sari Purba; Irhamni Irhamni"
       },
       "source": "10.62755/gsenv.2027.01",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261223-01",
+      "found_at": "2026-12-23T07:51:01+08:00",
+      "sheet": "产污与污染当量",
+      "title": "Facultative mixotrophic bacteria from intensive Litopenaeus vannamei ponds in South Sulawesi, Indonesia: Growth enhancement and nitrogen–sulfur transformation potential",
+      "authors": "Ardiansyah; Amrullah; Dahlia; Indrayani; Aldy Mulyadin; Khusnul Khatimah",
+      "journal": "Aquaculture Reports",
+      "year": 2026,
+      "doi": "10.1016/j.aqrep.2026.103986",
+      "link": "https://doi.org/10.1016/j.aqrep.2026.103986",
+      "abstract": "Intensive aquaculture of Litopenaeus vannamei can promote the accumulation of nitrogenous and reduced sulfur compounds, potentially affecting water quality and shrimp production. Indigenous bacteria may contribute to their transformation, but their physiological characteristics and functional potential in intensive shrimp ponds remain insufficiently characterized. This study evaluated the growth characteristics, ammonium and thiosulfate removal, and functional genes of culturable bacteria isolated from intensive L. vannamei ponds. Forty-eight bacterial isolates were obtained from water and sediment samples from three intensive shrimp ponds in Bone Regency, South Sulawesi, Indonesia. Ten representative isolates were selected for physiological and molecular characterization. All isolates gre",
+      "values": {
+        "数据来源": "10.1016/j.aqrep.2026.103986",
+        "年份": "2026",
+        "备注（参考文献题目）": "Facultative mixotrophic bacteria from intensive Litopenaeus vannamei ponds in South Sulawesi, Indonesia: Growth enhancement and nitrogen–sulfur transformation potential | DOI:10.1016/j.aqrep.2026.103986",
+        "文献来源（作者+et al）": "Ardiansyah; Amrullah; Dahlia; Indrayani; Aldy Mulyadin; Khusnul Khatimah"
+      },
+      "source": "10.1016/j.aqrep.2026.103986",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261223-02",
+      "found_at": "2026-12-23T07:51:01+08:00",
+      "sheet": "产污与污染当量",
+      "title": "Integrating TAN Concentration Changes, Acute Toxicity, and Species Sensitivity Distributions for Ecological Risk Screening in Marine Aquaculture",
+      "authors": "Young-Gil Shin; Min Ryeol Kim; Hyeong Ju Seok; Choul-Hee Hwang; Tae Won Kim",
+      "journal": "Journal of Marine Science and Engineering",
+      "year": 2026,
+      "doi": "10.3390/jmse14242486",
+      "link": "https://doi.org/10.3390/jmse14242486",
+      "abstract": "Aquaculture-derived ammonia may affect marine organisms. We examined changes in total ammonia nitrogen (TAN) in recirculating cultures of Pacific abalone (Haliotis discus hannai) and whiteleg shrimp (Litopenaeus vannamei) using generalized additive models. Maximum-likelihood probit analysis of acute toxicity test data yielded median lethal concentrations (LC50), while the General Unified Threshold Model of Survival (GUTS) was fitted using Bayesian Markov chain Monte Carlo to characterize time-dependent survival. Species sensitivity distributions (SSDs) combined experimental and published LC50 data for cultured and live-feed species. TAN remained ≤ 0.20 mg N/L over 14 days in H. discus hannai cultures but reached 3.27 and 11.76 mg N/L after 7 days in low- and high-density L. vannamei cultur",
+      "values": {
+        "数据来源": "10.3390/jmse14242486",
+        "年份": "2026",
+        "备注（参考文献题目）": "Integrating TAN Concentration Changes, Acute Toxicity, and Species Sensitivity Distributions for Ecological Risk Screening in Marine Aquaculture | DOI:10.3390/jmse14242486",
+        "文献来源（作者+et al）": "Young-Gil Shin; Min Ryeol Kim; Hyeong Ju Seok; Choul-Hee Hwang; Tae Won Kim"
+      },
+      "source": "10.3390/jmse14242486",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261223-03",
+      "found_at": "2026-12-23T07:51:01+08:00",
+      "sheet": "生长参数",
+      "title": "Integrated Metabolomic and Proteomic Analyses Reveal Hepatopancreatic Metabolic Alterations in Pacific White Shrimp (Litopenaeus vannamei) Fed a High-CAP Diet",
+      "authors": "Xiaobo Yan; Jun Yu; Yuxin Zhuo; Yu Guo; Qizhen Xiao; Beiping Tan; Lili Shi; Shuang Zhang",
+      "journal": "Microorganisms",
+      "year": 2026,
+      "doi": "10.3390/microorganisms14123009",
+      "link": "https://doi.org/10.3390/microorganisms14123009",
+      "abstract": "This study investigated the effects of a high Clostridium autoethanogenum protein (CAP) dietary formulation on growth performance and hepatopancreatic metabolism in Pacific white shrimp (Litopenaeus vannamei). Juvenile shrimp (initial body weight, 0.63 ± 0.02 g) were fed a fishmeal-rich diet (FM48; 70.60% fishmeal) or a CAP-based diet (CAP48; 44.90% CAP and 15.00% fishmeal) for 8 weeks. Both diets contained approximately 48% crude protein and 7.6% crude lipid, with three replicate tanks per treatment. The results showed that compared with the FM48 group, shrimp in the CAP48 group exhibited significantly lower survival rate, weight gain rate, and specific growth rate, accompanied by a significantly higher feed conversion ratio (p < 0.05). Hepatopancreatic acid phosphatase was significantly ",
+      "values": {
+        "饵料系数 (FCR)": "0.05",
+        "数据来源": "10.3390/microorganisms14123009",
+        "年份": "2026",
+        "备注（参考文献题目）": "Integrated Metabolomic and Proteomic Analyses Reveal Hepatopancreatic Metabolic Alterations in Pacific White Shrimp (Litopenaeus vannamei) Fed a High-CAP Diet | DOI:10.3390/microorganisms14123009",
+        "文献来源（作者+et al）": "Xiaobo Yan; Jun Yu; Yuxin Zhuo; Yu Guo; Qizhen Xiao; Beiping Tan; Lili Shi; Shuang Zhang"
+      },
+      "source": "10.3390/microorganisms14123009",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261223-04",
+      "found_at": "2026-12-23T07:51:01+08:00",
+      "sheet": "经济效益分析",
+      "title": "Proteomic analysis reveals cold-tolerance mechanisms of Litopenaeus vannamei involved in cold stress",
+      "authors": "Chunling Yang; Weilin Zhu; Xiuli Chen; Min Peng; Qiangyong Li; Qingyun Liu; Haonan Zhao; Tiancong Chen",
+      "journal": "Scientific Reports",
+      "year": 2026,
+      "doi": "10.1038/s41598-026-84621-w",
+      "link": "https://doi.org/10.1038/s41598-026-84621-w",
+      "abstract": "Litopenaeus vannamei is a globally dominant cultivated shrimp species, and low temperature stress severely restricts its growth, feeding metabolism, and survival rate, causing substantial economic losses in aquaculture. In this study, we aimed to understand the molecular mechanisms underlying the response of L. vannamei to cold stress. We performed proteomic analysis on common and cold-tolerant shrimp cultivars at different temperatures (28 °C, 18 °C, and 10 °C) and constructed a protein-protein interaction (PPI) network to determine how the proteins interact with each other. We identified 308, 499, and 517 differentially expressed proteins (DEPs) between two cultivars at 28 °C, 18 °C, and 10 °C, respectively. Most DEPs were enriched in cellular and metabolic processes at 10 °C, while ther",
+      "values": {
+        "水温 (°C)": "28",
+        "数据来源": "10.1038/s41598-026-84621-w",
+        "年份": "2026",
+        "备注（参考文献题目）": "Proteomic analysis reveals cold-tolerance mechanisms of Litopenaeus vannamei involved in cold stress | DOI:10.1038/s41598-026-84621-w",
+        "文献来源（作者+et al）": "Chunling Yang; Weilin Zhu; Xiuli Chen; Min Peng; Qiangyong Li; Qingyun Liu; Haonan Zhao; Tiancong Chen"
+      },
+      "source": "10.1038/s41598-026-84621-w",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261223-05",
+      "found_at": "2026-12-23T07:51:01+08:00",
+      "sheet": "经济效益分析",
+      "title": "The Impact of Supplementing Lactococcis Lactis As Probiotics on EMS/AHPND Infected White-Legged Shrimp",
+      "authors": "Tengku Haziyamin Tengku Abdul Hamid; Mohd Firdaus-Nawi; Khairina Kamarudin",
+      "journal": "International Journal of Life Sciences and Biotechnology",
+      "year": 2026,
+      "doi": "10.38001/ijlsb.2000847",
+      "link": "https://doi.org/10.38001/ijlsb.2000847",
+      "abstract": "Shrimp aquaculture has been facing severe threats from Early Mortality Syndrome (EMS) or Acute Hepatopancreatic Necrosis Disease (AHPND), a devastating disease caused by the bacterium Vibrio parahaemolyticus. The disease has not only caused significant economic burden, but it also raises environmental and health concerns following the overuse of antibiotics, which fuels antimicrobial resistance. In a recent work, a Lactococcus lactis strain has showed potential as probiotics for shrimp in combating EMS. A study was carried out further using large sample size (~40 per group) and activated charcoal-treated V. parahaemolyticus to mimic real-world EMS infection scenarios. Juvenile shrimp (Litopenaeus vannamei) were divided into four groups: Treatment A (untreated controls), Treatment B (probio",
+      "values": {
+        "数据来源": "10.38001/ijlsb.2000847",
+        "年份": "2026",
+        "备注（参考文献题目）": "The Impact of Supplementing Lactococcis Lactis As Probiotics on EMS/AHPND Infected White-Legged Shrimp | DOI:10.38001/ijlsb.2000847",
+        "文献来源（作者+et al）": "Tengku Haziyamin Tengku Abdul Hamid; Mohd Firdaus-Nawi; Khairina Kamarudin"
+      },
+      "source": "10.38001/ijlsb.2000847",
       "confidence": "待核对（摘要自动抽取）",
       "status": "pending"
     }

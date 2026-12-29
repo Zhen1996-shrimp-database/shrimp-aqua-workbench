@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:56:11+08:00",
+  "updated_at": "2026-12-30T07:51:01+08:00",
   "rows": [
     {
       "id": "DR-20261219-01",
@@ -211,6 +211,111 @@
         "文献来源（作者+et al）": "Tengku Haziyamin Tengku Abdul Hamid; Mohd Firdaus-Nawi; Khairina Kamarudin"
       },
       "source": "10.38001/ijlsb.2000847",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261230-01",
+      "found_at": "2026-12-30T07:51:01+08:00",
+      "sheet": "生长参数",
+      "title": "From antibacterial activity to host safety: Garlic and honey against pathogenic Vibrio spp. in shrimp aquaculture",
+      "authors": "Hamzah Hamzah; Titin Kurniasih; Novita Panigoro; Agustien Naryaningsih; Endah Soetanti; Sugeng Joko Purnomo; Muslimin Muslimin; Khoirul Fatah",
+      "journal": "Ecological Engineering & Environmental Technology",
+      "year": 2026,
+      "doi": "10.12912/27197050/243051",
+      "link": "https://doi.org/10.12912/27197050/243051",
+      "abstract": "Vibriosis remains a major constraint to sustainable shrimp aquaculture, creating an urgent need for effective and host-safe alternatives to synthetic antibiotics. This study evaluated the antibacterial activity and host safety of natural products against three pathogenic Vibrio spp. associated with shrimp culture, namely Vibrio harveyi , Vibrio parahaemolyticus , and Vibrio alginolyticus . Bacterial isolates were confirmed using species-specific polymerase chain reaction (PCR), followed by in vitro screening of nine natural materials using the agar diffusion assay. Garlic ( Allium sativum ) and honey exhibited the strongest antibacterial activity and were subsequently evaluated for minimum inhibitory concentration (MIC) and acute toxicity against PL8 Penaeus vannamei . Garlic produced inhi",
+      "values": {
+        "数据来源": "10.12912/27197050/243051",
+        "年份": "2026",
+        "备注（参考文献题目）": "From antibacterial activity to host safety: Garlic and honey against pathogenic Vibrio spp. in shrimp aquaculture | DOI:10.12912/27197050/243051",
+        "文献来源（作者+et al）": "Hamzah Hamzah; Titin Kurniasih; Novita Panigoro; Agustien Naryaningsih; Endah Soetanti; Sugeng Joko Purnomo; Muslimin Muslimin; Khoirul Fatah"
+      },
+      "source": "10.12912/27197050/243051",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261230-02",
+      "found_at": "2026-12-30T07:51:01+08:00",
+      "sheet": "水质参数数据",
+      "title": "A System Dynamic Model of Vibrio sp. with Plankton Interaction in Intensive Shrimp Pond Ecosystem",
+      "authors": "Heri Ariadi; Tri Yusufi Mardiana; Linayati Linayati; Farchan Mushaf Al Ramadhani; Huynh Thanh Van Pham",
+      "journal": "Biosaintifika: Journal of Biology & Biology Education",
+      "year": 2026,
+      "doi": "10.15294/biosaintifika.v18i3.59360",
+      "link": "https://doi.org/10.15294/biosaintifika.v18i3.59360",
+      "abstract": "The sustainability of intensive shrimp farming cycles is strongly determined by the interactions among plankton communities, bacterial populations, and the stability of pond water quality. This study aimed to analyze the interaction between Vibrio sp. bacteria and plankton communities to support disease risk management strategies in semi-floc and Recirculating Aquaculture System (RAS) shrimp farming systems. The study was conducted in an intensive shrimp farm located in Banten, Indonesia, throughout one operational farming cycle using a causal ex-post facto research design. The observed parameters included water quality, plankton abundance, total bacterial population, and Vibrio sp. abundance. The results showed that the dominant plankton groups were Chlorella sp., Chlamydomonas sp., Perid",
+      "values": {
+        "数据来源": "10.15294/biosaintifika.v18i3.59360",
+        "年份": "2026",
+        "备注（参考文献题目）": "A System Dynamic Model of Vibrio sp. with Plankton Interaction in Intensive Shrimp Pond Ecosystem | DOI:10.15294/biosaintifika.v18i3.59360",
+        "文献来源（作者+et al）": "Heri Ariadi; Tri Yusufi Mardiana; Linayati Linayati; Farchan Mushaf Al Ramadhani; Huynh Thanh Van Pham"
+      },
+      "source": "10.15294/biosaintifika.v18i3.59360",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261230-03",
+      "found_at": "2026-12-30T07:51:01+08:00",
+      "sheet": "生长参数",
+      "title": "Restoration of gut microbiome of Pacific whiteleg shrimp, Penaeus vannamei following therapeutic exposure to aquaculture antibiotic, oxytetracycline",
+      "authors": "Leela Venkata Sairam; B. Chrisolite; C. K. Krupesh; B. Swarnalatha; G. Bharath; Gayathri Suresh; Prasanna Kumar Patil",
+      "journal": "Frontiers in Microbiology",
+      "year": 2026,
+      "doi": "10.3389/fmicb.2026.1988603",
+      "link": "https://doi.org/10.3389/fmicb.2026.1988603",
+      "abstract": "Antibiotic therapy is an important component of bacterial disease management in shrimp aquaculture. Antimicrobial exposure risks the altering gut microbiota and selectively enhance the growth of resistant bacterial populations. The present study investigated the effects of therapeutic oxytetracycline (OTC) on the gut bacterial community and associated antimicrobial resistance during post exposure recovery in Pacific whiteleg shrimp (Penaeus vannamei). Culture-dependent and 16S rRNA gene amplicon sequencing approaches were used to assess levels of OTC-resistant isolates and gut microbial abundance, diversity and composition. Additionally, tetracycline resistance genes and predicted functional and AMR-associated profiles were evaluated. The OTC-exposure induced a transient reduction in total",
+      "values": {
+        "数据来源": "10.3389/fmicb.2026.1988603",
+        "年份": "2026",
+        "备注（参考文献题目）": "Restoration of gut microbiome of Pacific whiteleg shrimp, Penaeus vannamei following therapeutic exposure to aquaculture antibiotic, oxytetracycline | DOI:10.3389/fmicb.2026.1988603",
+        "文献来源（作者+et al）": "Leela Venkata Sairam; B. Chrisolite; C. K. Krupesh; B. Swarnalatha; G. Bharath; Gayathri Suresh; Prasanna Kumar Patil"
+      },
+      "source": "10.3389/fmicb.2026.1988603",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261230-04",
+      "found_at": "2026-12-30T07:51:01+08:00",
+      "sheet": "生长参数",
+      "title": "Filamentous Algae as Food and Habitat Resources for Freshwater Shrimp (Neocaridina denticulata): Laboratory Evidence and Field-Scale Evaluation",
+      "authors": "Young Woo Kim; Jihoon Kim; Dakyum Roh; Wooseok Hur; Young Suk Joo; Seong-Jun Chun",
+      "journal": "Fishes",
+      "year": 2026,
+      "doi": "10.3390/fishes11120761",
+      "link": "https://doi.org/10.3390/fishes11120761",
+      "abstract": "The freshwater shrimp Neocaridina denticulata has commercial potential, yet production methods adapted to its benthic feeding ecology remain limited. To evaluate filamentous algae at two distinct scales, we conducted a 46-day replicated laboratory feeding trial to assess short-term individual responses and a seasonal, descriptive pond comparison to observe population-level dynamics under operational culture conditions. In the laboratory, three diets were tested in triplicate tanks: commercial feed alone, feed supplemented with filamentous algae, and a diet with 50% less commercial feed supplemented with algae. The feed-plus-algae group showed the highest final wet weight and a greater proportion of egg-bearing individuals, while the reduced-feed-plus-algae group maintained growth comparabl",
+      "values": {
+        "数据来源": "10.3390/fishes11120761",
+        "年份": "2026",
+        "备注（参考文献题目）": "Filamentous Algae as Food and Habitat Resources for Freshwater Shrimp (Neocaridina denticulata): Laboratory Evidence and Field-Scale Evaluation | DOI:10.3390/fishes11120761",
+        "文献来源（作者+et al）": "Young Woo Kim; Jihoon Kim; Dakyum Roh; Wooseok Hur; Young Suk Joo; Seong-Jun Chun"
+      },
+      "source": "10.3390/fishes11120761",
+      "confidence": "待核对（摘要自动抽取）",
+      "status": "pending"
+    },
+    {
+      "id": "DR-20261230-05",
+      "found_at": "2026-12-30T07:51:01+08:00",
+      "sheet": "生长参数",
+      "title": "Postlarval Vaccination of Transgenerationally Primed Litopenaeus vannamei Improves Resistance to Vibrio parahaemolyticus",
+      "authors": "Ardana Kurniaji; Sri Nuryati; Sukenda Sukenda; Alimuddin Alimuddin; Hasan Nasrullah",
+      "journal": "Indonesian Aquaculture Journal",
+      "year": 2026,
+      "doi": "10.15578/iaj.21.2.2026.137-147",
+      "link": "https://doi.org/10.15578/iaj.21.2.2026.137-147",
+      "abstract": "Acute hepatopancreatic necrosis disease (AHPND) caused by Vibrio parahaemolyticus (VpAHPND) threatens Pacific white shrimp (Litopenaeus vannamei) production, particularly during the first month after stocking. This study evaluated transgenerational immune priming (TGIP) through broodstock vaccination and its combination with subsequent postlarval vaccination against VpAHPND. PL12 shrimp were reared for 90 days in four replicate tanks per treatment: offspring of unvaccinated broodstock (NT), offspring of vaccinated broodstock (T), and TGIP offspring that received immersion vaccination at PL12, followed by an oral booster at DOC 15 (TV). Before stocking, T and TV offspring exhibited higher expression of DSCAM, proPO, and HisH1 than NT. At DOC 1, TV shrimp showed increased expression of all s",
+      "values": {
+        "数据来源": "10.15578/iaj.21.2.2026.137-147",
+        "年份": "2026",
+        "备注（参考文献题目）": "Postlarval Vaccination of Transgenerationally Primed Litopenaeus vannamei Improves Resistance to Vibrio parahaemolyticus | DOI:10.15578/iaj.21.2.2026.137-147",
+        "文献来源（作者+et al）": "Ardana Kurniaji; Sri Nuryati; Sukenda Sukenda; Alimuddin Alimuddin; Hasan Nasrullah"
+      },
+      "source": "10.15578/iaj.21.2.2026.137-147",
       "confidence": "待核对（摘要自动抽取）",
       "status": "pending"
     }
